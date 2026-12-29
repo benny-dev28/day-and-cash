@@ -1,0 +1,10 @@
+import { build } from 'esbuild'; import fs from 'node:fs'; import { execSync } from 'node:child_process';
+const out = '../docs'; fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
+await build({ entryPoints: ['sync.src.js'], bundle: true, minify: true, format: 'esm', target: 'es2020', legalComments: 'none', outfile: out + '/sync.js' });
+for (const f of ['config.js', 'platform.js', 'sw.js', 'manifest.webmanifest', '_headers', 'icon-192.png', 'icon-512.png', 'icon-180.png']) fs.copyFileSync(f, out + '/' + f);
+const head = '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#ffd32e" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#4a3d00" media="(prefers-color-scheme: dark)"><meta name="robots" content="noindex">\n<script src="config.js"></script><script src="platform.js"></script>\n';
+let h = fs.readFileSync('../index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>\n/, '');
+h = h.replace('<style>', () => head + '<style>');
+fs.writeFileSync(out + '/index.html', h);
+fs.writeFileSync(out + '/.nojekyll', '');
+execSync('cd .. && rm -f day-and-cash-site.zip && cd docs && zip -qr ../day-and-cash-site.zip .');
