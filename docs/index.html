@@ -199,7 +199,7 @@ ol{margin:0 0 8px;padding-left:22px;display:grid;gap:8px}
 
 <dialog id="d-set" aria-labelledby="ds-h"><div class="stackd"><h2 id="ds-h">Settings</h2>
  <label>Currency<select id="s-cur"></select></label>
- <div><h3>Alarm sound</h3><p style="margin-block:4px 10px">While this page is open, reminders ring here until you dismiss them. Your phone's calendar covers the rest of the time.</p><button class="quiet" data-a="test">Test alarm</button></div>
+ <div><h3>Alarm sound</h3><p style="margin-block:4px 10px">While this page is open, reminders ring here until you dismiss them. Ones you've put on your phone only show here without sound, so your phone's tone plays alone.</p><button class="quiet" data-a="test">Test alarm</button></div>
  <div><h3>Backup</h3><p style="margin-block:4px 10px">Save a copy of your tasks and money entries, or bring one in. Restoring adds to what is here.</p><div class="row"><button class="quiet" data-a="backup" id="s-bk" hidden>Download backup</button><button class="quiet" data-a="pick">Restore a backup</button><input type="file" id="s-file" accept=".json,application/json" aria-label="Backup file" hidden></div></div>
  <div id="s-acct" hidden></div>
  <div class="foot"><span></span><button class="main" data-a="close">Done</button></div></div></dialog>
@@ -471,11 +471,12 @@ let ac,beep,rung=LS.get('dc-rung',{}),snoozed={};
 const wake=()=>{try{ac??=new(self.AudioContext||self.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}catch{}};
 for(const e of['pointerdown','keydown'])addEventListener(e,wake,true);
 function chirp(){if(!ac||ac.state!=='running')return;const t=ac.currentTime;[0,.18,.36].forEach((d,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=[784,988,1175][i];g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(.5,t+d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d+.17);o.connect(g).connect(ac.destination);o.start(t+d);o.stop(t+d+.2)})}
-function ring(t,k,msg,key){ringing={t,key,k,msg};$('r-k').textContent=k;$('r-h').textContent=t.title;$('r-m').textContent=msg;$('r-go').hidden=!t.id||!!t.running;$('ring').showModal();chirp();navigator.vibrate?.([300,150,300]);clearInterval(beep);let n=0;beep=setInterval(()=>{if(++n>400)clearInterval(beep);else{chirp();navigator.vibrate?.(300)}},1500)}
+/* quiet: the phone's calendar already rings for this one, so only show the box */
+function ring(t,k,msg,key,quiet){ringing={t,key,k,msg};$('r-k').textContent=k;$('r-h').textContent=t.title;$('r-m').textContent=msg;$('r-go').hidden=!t.id||!!t.running;$('ring').showModal();clearInterval(beep);if(quiet)return;chirp();navigator.vibrate?.([300,150,300]);let n=0;beep=setInterval(()=>{if(++n>400)clearInterval(beep);else{chirp();navigator.vibrate?.(300)}},1500)}
 function stopRing(){clearInterval(beep);ringing=null}
 function check(){
   if(ringing)return;const now=Date.now();
-  const fire=(t,when,key,k,msg)=>{const w=snoozed[key]||when;if(now<w||now>w+6e5||(rung[key]&&!snoozed[key]))return false;rung[key]=now;delete snoozed[key];for(const x in rung)if(now-rung[x]>3*864e5)delete rung[x];LS.set('dc-rung',rung);ring(t,k,msg,key);return true};
+  const fire=(t,when,key,k,msg)=>{const w=snoozed[key]||when;if(now<w||now>w+6e5||(rung[key]&&!snoozed[key]))return false;const quiet=k==='Reminder'&&!snoozed[key]&&t.cal===calKey(t);rung[key]=now;delete snoozed[key];for(const x in rung)if(now-rung[x]>3*864e5)delete rung[x];LS.set('dc-rung',rung);ring(t,k,msg,key,quiet);return true};
   for(const t of tasks){if(t.done)continue;
     if(t.start&&t.remind>=0){const s=at(t);if(fire(t,s-t.remind*6e4,t.id+s+'r'+t.remind,'Reminder',`${s>now+3e4?'Starts at':'Due at'} ${hm(t.start)}${t.mins?', '+dur(t.mins)+' allocated':''}`))return}
     if(t.running&&t.mins&&fire(t,t.running+(t.mins*60-(t.spent||0))*1000,t.id+'u'+t.mins,"Time's up",`You've used the ${dur(t.mins)} you allocated.`))return}
