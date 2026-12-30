@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#171717,#f2f2f2);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#e6e6e6,#2e2e2e);--field:light-dark(#f6f6f6,#1a1a1a);--fieldink:var(--ink);--block:light-dark(#171717,#f2f2f2);--blockink:light-dark(#fff,#171717);--card:light-dark(#171717,#272727);--cardink:light-dark(#fff,#f2f2f2);--in:light-dark(#2f6fde,#7aa7ff);--out:light-dark(#8c8c8c,#7d7d7d);--tint:light-dark(#f3f3f3,#222);--now:light-dark(#c0392b,#ff8a7a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#171717;--soft:#666;--line:#e6e6e6;--field:#f6f6f6;--block:#171717;--blockink:#fff;--card:#171717;--cardink:#fff;--in:#2f6fde;--out:#8c8c8c;--tint:#f3f3f3;--now:#c0392b;--fieldink:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]):not([data-mode=light]){color-scheme:dark;--bg:#121212;--ink:#f2f2f2;--soft:#a3a3a3;--line:#2e2e2e;--field:#1a1a1a;--block:#f2f2f2;--blockink:#171717;--card:#272727;--cardink:#f2f2f2;--in:#7aa7ff;--out:#7d7d7d;--tint:#222;--now:#ff8a7a}}
+:root[data-theme=dark]:not([data-mode=light]),:root[data-mode=dark]{color-scheme:dark;--bg:#121212;--ink:#f2f2f2;--soft:#a3a3a3;--line:#2e2e2e;--field:#1a1a1a;--block:#f2f2f2;--blockink:#171717;--card:#272727;--cardink:#f2f2f2;--in:#7aa7ff;--out:#7d7d7d;--tint:#222;--now:#ff8a7a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-padding-top:72px}
@@ -179,15 +179,10 @@ ol{margin:0 0 8px;padding-left:22px;display:grid;gap:8px}
  <div class="foot"><button type="button" class="quiet" id="m-del" data-a="delMoney">Delete</button><div class="row"><button type="button" class="quiet" data-a="close">Cancel</button><button class="main">Save entry</button></div></div></form></dialog>
 
 <dialog id="d-phone" aria-labelledby="dp-h"><div class="stackd"><h2 id="dp-h">Put alarms on your phone</h2>
- <p>Add these to Google Calendar. With the one-time setup below, your phone then rings like an alarm even when this page is closed.</p>
+ <p>Add these to Google Calendar. Your phone's calendar then alerts you even when this page is closed.</p>
  <div><h3>Add to Google Calendar</h3><p style="font-size:15px;color:var(--soft);margin-top:4px">Each event starts at the moment it should ring.</p><div id="p-links"></div></div>
  <div id="p-file"><h3>Or add them all in one file</h3><p style="margin-block:4px 10px;font-size:15px;color:var(--soft)">Works best on iPhone. Open the file and choose your Google calendar. Use this or the buttons above for a task, not both.</p><button class="quiet" data-a="ics">Save calendar file</button></div>
- <details id="p-and"><summary>Set up ringing on Android (once)</summary><ol>
-  <li>In Google Calendar, open Settings, then Events under your account. Set the default notification to the time of the event (0 minutes before).</li>
-  <li>Install Fossify Calendar, a free app. In its settings, turn on CalDAV sync, allow calendar access, and select your Google calendar.</li>
-  <li>In the same settings, set the audio stream used by reminders to Alarm, and turn on Loop reminders until dismissed. Pick a loud reminder sound.</li>
-  <li>Allow its notifications and alarms, and set its battery use to Unrestricted.</li>
-  <li>Turn off notifications for Google Calendar itself on this phone, so you don't get two alerts.</li></ol></details>
+ <details id="p-and"><summary>Use Android? Get the app</summary><p>The Day and cash app for Android sets real alarms by itself, so you can skip the calendar. Open this link on your phone, then sign in with the same account.</p><p style="margin-top:10px"><a class="btn quiet" href="https://benny-dev28.github.io/day-and-cash/day-and-cash.apk">Download the Android app</a></p></details>
  <details id="p-ios"><summary>Set up ringing on iPhone (once)</summary><ol>
   <li>In Settings, add your Google account under Calendar accounts and turn on Calendars.</li>
   <li>In Shortcuts, create an automation for a time of day, such as 5:00 AM, daily, set to run immediately.</li>
