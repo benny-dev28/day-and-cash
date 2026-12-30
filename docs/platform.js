@@ -4,9 +4,15 @@
   const $ = i => document.getElementById(i);
   const ready = new Promise(r => document.readyState === 'loading' ? addEventListener('DOMContentLoaded', r) : r());
 
+  /* the Android app adds DayCashAndroid; only this site's address can reach it */
+  const android = window.DayCashAndroid;
+  const phone = android && { state: null, onstate: null, post: m => android.postMessage(JSON.stringify(m)) };
+  if (phone) android.onmessage = e => { try { phone.state = JSON.parse(e.data); phone.onstate?.(); } catch {} };
+
   const downloads = {
     async save({ filename, data }) {
       const type = { ics: 'text/calendar', csv: 'text/csv', json: 'application/json' }[filename.split('.').pop()] || 'text/plain';
+      if (phone && typeof data === 'string') { phone.post({ type: 'save', filename, mime: type, data }); return { status: 'saved' }; }
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([data], { type: type + ';charset=utf-8' }));
       a.download = filename;
@@ -73,9 +79,11 @@
     let box, user;
     await new Promise(ok => S.onUser(async u => {
       if (u && !user) { user = u; box?.remove(); ok(); }
-      else if (!u && user) location.reload();
-      else if (!u && !box) { box = true; box = await signIn(S); }
+      else if (!u && user) { phone?.post({ type: 'signout' }); location.reload(); }
+      else if (!u && !box) { phone?.post({ type: 'signout' }); box = true; box = await signIn(S); }
     }));
+    /* lets the app fetch tasks added on other devices, so it can ring for them */
+    phone?.post({ type: 'auth', uid: user.uid, refreshToken: user.refreshToken, apiKey: cfg.apiKey, projectId: cfg.projectId });
     /* bring along anything saved on this device before sync was turned on */
     const old = readLocal(), keys = Object.keys(old);
     if (keys.length) {
@@ -97,6 +105,6 @@
   };
   const store = cfg ? cloud() : device();
   store.catch(e => console.error(e));
-  window.claude = { standalone: true, use: async n => n === 'downloads' ? downloads : n === 'db' || n === 'user' ? (await store)[n] : null };
+  window.claude = { standalone: true, phone, use: async n => n === 'downloads' ? downloads : n === 'db' || n === 'user' ? (await store)[n] : null };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 })();

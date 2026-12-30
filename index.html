@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Day and cash</title>
-<meta name="claude:search" content="A personal to-do and cash tracker. Type a task like Gym 5pm 1h and it reads the time and length. The next task shows large with a timer, above the rest of the day's list and a progress bar. Record money in and money out, then read a report for each month. Reminders ring on the page and export to a phone calendar, with setup steps for alarm-style ringing. Yellow header band over white lists; similar to a daily planner, time tracker, cash book or income and expense tracker.">
+<meta name="claude:search" content="A personal to-do and cash tracker. Type a task like Gym 5pm 1h and it reads the time and length. The next task shows large with a timer, above the rest of the day's list and a progress bar. Record money in and money out, then read a report for each month. Reminders ring on the page and export to a phone calendar, with setup steps for alarm-style ringing. Plain black, white and grey look with one blue accent, in light or dark; similar to a daily planner, time tracker, cash book or income and expense tracker.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1a13);--ink:light-dark(#17150d,#f6f1de);--soft:light-dark(#635e4c,#b9b195);--line:light-dark(#e4e0d2,#3a3627);--field:light-dark(#ffd32e,#4a3d00);--fieldink:light-dark(#17150d,#fff0b0);--block:light-dark(#17150d,#ffd32e);--blockink:light-dark(#ffe98f,#17150d);--in:light-dark(#1f5fd0,#5b8ff0);--out:light-dark(#e8502a,#e8623c);--tint:light-dark(#f6f3e8,#28251b);--now:light-dark(#c8300c,#ff9a78)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#171717,#f2f2f2);--soft:light-dark(#666,#a3a3a3);--line:light-dark(#e6e6e6,#2e2e2e);--field:light-dark(#f6f6f6,#1a1a1a);--fieldink:var(--ink);--block:light-dark(#171717,#f2f2f2);--blockink:light-dark(#fff,#171717);--card:light-dark(#171717,#272727);--cardink:light-dark(#fff,#f2f2f2);--in:light-dark(#2f6fde,#7aa7ff);--out:light-dark(#8c8c8c,#7d7d7d);--tint:light-dark(#f3f3f3,#222);--now:light-dark(#c0392b,#ff8a7a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-padding-top:72px}
@@ -25,7 +26,7 @@ button:hover,.btn:hover{filter:brightness(.94)}button:disabled{opacity:.45;curso
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 nav.tabs{position:fixed;inset:auto 0 0;z-index:5;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;gap:4px;padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px))}
 nav.tabs a{flex:1;max-width:180px;flex-direction:column;gap:2px;font-size:13px;color:var(--soft)}
-nav.tabs a[aria-current]{background:var(--field);color:var(--fieldink)}
+nav.tabs a[aria-current]{background:var(--tint);color:var(--ink)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .top b{font:700 18px Gabarito,sans-serif}
 .head{display:flex;flex-wrap:wrap;gap:14px;align-items:end;justify-content:space-between;margin-block:8px 18px}
@@ -54,9 +55,9 @@ section.list{padding-block:26px 6px}
 ul{list-style:none;margin:0;padding:0}
 .top h1{font-size:clamp(34px,6vw,48px)}#daySub{font-size:16px}
 #prog{margin-bottom:16px}#prog .pl{display:flex;justify-content:space-between;gap:12px;font-weight:600}#prog .pb{height:10px;border-radius:10px;background:color-mix(in srgb,var(--fieldink) 18%,transparent);margin-block:6px 5px;overflow:hidden}#prog .pb i{display:block;height:100%;background:var(--fieldink);border-radius:10px}#prog small{font-size:14px}
-#f-quick{display:flex;gap:8px;background:var(--bg);color:var(--ink);border-radius:16px;padding:6px}#f-quick input{flex:1;border:0;background:none;font-size:17px;min-height:48px}#f-quick input:focus{outline:0}#f-quick:focus-within{outline:3px solid var(--in);outline-offset:2px}#f-quick button{min-height:48px;padding-inline:16px}#f-quick input::placeholder{color:var(--soft);opacity:1}
+#f-quick{display:flex;gap:8px;background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);border-radius:16px;padding:6px}#f-quick input{flex:1;border:0;background:none;font-size:17px;min-height:48px}#f-quick input:focus{outline:0}#f-quick:focus-within{outline:3px solid var(--in);outline-offset:2px}#f-quick button{min-height:48px;padding-inline:16px}#f-quick input::placeholder{color:var(--soft);opacity:1}
 .qh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-left:6px}.qh p{font-size:15px}.qh button{flex:none;padding-inline:8px;text-decoration:underline;text-underline-offset:3px;font-weight:500}
-.fc{background:var(--block);color:var(--blockink);border-radius:18px;padding:16px 18px;margin-top:8px;display:grid;gap:4px}.fc h2{font-size:24px;overflow-wrap:anywhere}.fc .big{font:700 34px/1.1 Gabarito,sans-serif;font-variant-numeric:tabular-nums}.fc .bar{max-width:none;background:color-mix(in srgb,var(--blockink) 25%,transparent)}.fc .bar i,.fc .bar.over i{background:var(--blockink)}.fc .row{margin-top:10px}.fc .go{background:var(--blockink);color:var(--block)}.fc .row button{min-height:48px}
+.fc{background:var(--card);color:var(--cardink);border-radius:18px;padding:16px 18px;margin-top:8px;display:grid;gap:4px}.fc h2{font-size:24px;overflow-wrap:anywhere}.fc .big{font:700 34px/1.1 Gabarito,sans-serif;font-variant-numeric:tabular-nums}.fc .bar{max-width:none;background:color-mix(in srgb,var(--cardink) 25%,transparent)}.fc .bar i,.fc .bar.over i{background:var(--cardink)}.fc .row{margin-top:10px}.fc .go{background:var(--cardink);color:var(--card)}.fc .row button{min-height:48px}
 .task{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:0 6px;border-bottom:1px solid var(--line);align-items:center}
 .tick{width:48px;height:56px;padding:0}.tick span{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
 .tick svg{width:17px;height:17px;stroke-width:3;opacity:0}.tick:hover svg{opacity:.35}.tick[aria-checked=true] span{background:var(--ink);color:var(--bg)}.tick[aria-checked=true] svg{opacity:1}
@@ -64,7 +65,7 @@ ul{list-style:none;margin:0;padding:0}
 .task .t{font-weight:600;font-size:17px;line-height:1.3;overflow-wrap:anywhere}.task.done .t{text-decoration:line-through;color:var(--soft)}
 .task .m{font-size:15px;color:var(--soft);overflow-wrap:anywhere}.task .m b{color:var(--now)}
 .task .pl2{width:48px;height:48px;border-radius:50%;padding:0;background:var(--tint)}.task .pl2.main{background:var(--block)}
-.bar{height:8px;border-radius:8px;background:var(--line);margin-top:6px;overflow:hidden;max-width:520px;width:100%}.bar i{display:block;height:100%;background:var(--ink);border-radius:8px}.bar.over i{background:var(--out)}
+.bar{height:8px;border-radius:8px;background:var(--line);margin-top:6px;overflow:hidden;max-width:520px;width:100%}.bar i{display:block;height:100%;background:var(--ink);border-radius:8px}.bar.over i{background:var(--now)}
 summary::after{content:'';width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-5px 0 0 10px}details[open]>summary::after{transform:rotate(225deg);margin-top:4px}summary::-webkit-details-marker{display:none}
 .note.slim{flex-wrap:nowrap;padding-block:8px}.note.slim span{flex:1}.note.slim button{flex:none}.top+.week{margin-top:12px}
 details.dn summary{font:700 20px Gabarito,sans-serif}details.more{border-top:1px solid var(--line)}details.more>div{display:grid;gap:16px;padding-top:4px}
@@ -89,7 +90,7 @@ input,select{font:16px Figtree,system-ui,sans-serif;color:var(--ink);background:
 .band select{width:auto;background:transparent;color:inherit;border-color:currentColor}.band option{background:var(--bg);color:var(--ink)}
 label{display:grid;gap:5px;font-weight:600;font-size:15px}label small{font-weight:400;color:var(--soft)}
 dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:22px;overflow:auto}
-dialog::backdrop{background:rgb(20 17 5/.55)}
+dialog::backdrop{background:rgb(0 0 0/.55)}
 dialog form,dialog .stackd{display:grid;gap:16px}.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 dialog .foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 .seg{display:flex;background:var(--tint);border-radius:12px;padding:3px}.seg button{flex:1}.seg [aria-pressed=true]{background:var(--block);color:var(--blockink)}
@@ -102,7 +103,7 @@ ol{margin:0 0 8px;padding-left:22px;display:grid;gap:8px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.sum{grid-template-columns:repeat(2,minmax(0,1fr))}.sum div:first-child{grid-column:1/-1}table{font-size:14px}.week{gap:0;grid-template-columns:32px repeat(7,minmax(0,1fr)) 32px}}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .3s}}
-</style></head><body>
+</style><script>try{const m=JSON.parse(localStorage.getItem('dc-theme'));if(m)document.documentElement.dataset.mode=m}catch{}</script></head><body>
 
 <svg hidden><symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 21h4"/></symbol><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol><symbol id="play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol><symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="gear" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></symbol><symbol id="list" viewBox="0 0 24 24"><path d="M4 6l1.5 1.5L8 5M4 13l1.5 1.5L8 12M12 6.5h8M12 13.5h8M12 19.5h8"/></symbol><symbol id="cash" viewBox="0 0 24 24"><path d="M7 20V5M3.500 8.500L7 5l3.500 3.500M17 4v15M13.500 15.500L17 19l3.500-3.500"/></symbol><symbol id="rep" viewBox="0 0 24 24"><path d="M4 20h16M7 20v-7M12 20V5M17 20v-10"/></symbol></svg>
 
@@ -198,7 +199,9 @@ ol{margin:0 0 8px;padding-left:22px;display:grid;gap:8px}
 
 <dialog id="d-set" aria-labelledby="ds-h"><div class="stackd"><h2 id="ds-h">Settings</h2>
  <label>Currency<select id="s-cur"></select></label>
- <div><h3>Alarm sound</h3><p style="margin-block:4px 10px">While this page is open, reminders ring here until you dismiss them. Ones you've put on your phone only show here without sound, so your phone's tone plays alone.</p><button class="quiet" data-a="test">Test alarm</button></div>
+ <label>Theme<select id="s-theme"><option value="">Same as my device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+ <div id="s-phone" hidden><h3>Phone alarms</h3><p id="s-next" style="margin-block:4px 10px"></p><button class="quiet" data-a="phoneSet">Sound, volume and test</button></div>
+ <div id="s-page"><h3>Alarm sound</h3><p style="margin-block:4px 10px">While this page is open, reminders ring here until you dismiss them. Ones you've put on your phone only show here without sound, so your phone's tone plays alone.</p><button class="quiet" data-a="test">Test alarm</button></div>
  <div><h3>Backup</h3><p style="margin-block:4px 10px">Save a copy of your tasks and money entries, or bring one in. Restoring adds to what is here.</p><div class="row"><button class="quiet" data-a="backup" id="s-bk" hidden>Download backup</button><button class="quiet" data-a="pick">Restore a backup</button><input type="file" id="s-file" accept=".json,application/json" aria-label="Backup file" hidden></div></div>
  <div id="s-acct" hidden></div>
  <div class="foot"><span></span><button class="main" data-a="close">Done</button></div></div></dialog>
@@ -237,7 +240,9 @@ const spent=t=>(t.spent||0)+(t.running?Math.max(0,(Date.now()-t.running)/1000):0
 const leftOf=t=>t.done?0:Math.max(0,t.mins-spent(t)/60);
 const at=t=>{const d=day(t.date),m=toMin(t.start);d.setHours(0,m);return d.getTime()};
 const calKey=t=>['a2',t.title,t.start,t.mins,t.remind,t.repeat||t.date].join('|');
-const needsPhone=t=>!t.done&&t.start&&t.remind>=0&&t.cal!==calKey(t)&&(t.repeat||at(t)>Date.now());
+/* the Android app: it takes the task list and rings by itself */
+const phone=self.claude?.phone||null;
+const needsPhone=t=>!phone&&!set.androidApp&&!t.done&&t.start&&t.remind>=0&&t.cal!==calKey(t)&&(t.repeat||at(t)>Date.now());
 
 /* saving */
 const col=k=>`data/users/${uid}/lists/${k}`,chain={};
@@ -282,6 +287,7 @@ function renderTodo(){
   $('tasks').innerHTML=h;const dd=$('dn');if(dd)dd.ontoggle=()=>{dnOpen=dd.open};
   const np=tasks.filter(needsPhone);
   $('notes').innerHTML=np.length?`<div class="note slim"><span>${np.length===1?'1 alarm':np.length+' alarms'} not on your phone yet</span><button class="line" data-a="phoneAll" id="phoneAll">${ic('bell')}Put on phone</button></div>`:'';
+  if(phone?.state&&!phone.state.ready)$('notes').innerHTML=`<div class="note slim"><span>Alarms need a few phone settings turned on</span><button class="line" data-a="phoneSet">${ic('bell')}Turn on</button></div>`;
   notices();tick();if(foc&&document.activeElement===document.body)$(foc)?.focus();
 }
 let dnOpen=false;
@@ -424,8 +430,12 @@ function parse(raw){
 function hint(){const v=$('q').value.trim(),o=v&&parse(v);$('q-hint').textContent=o?[o.date===today()?'Today':o.date===addD(today(),1)?'Tomorrow':fd(o.date,{weekday:'short',day:'numeric',month:'short'}),o.start?hm(o.start):'any time',dur(o.mins),{daily:'every day',weekdays:'weekdays',weekly:'every week'}[o.repeat]].filter(Boolean).join(', '):''}
 $('q').addEventListener('input',hint);
 async function addTask(d){const id=nid(),n={id,...d};if(!await write('tasks',id,'set',{...d,spent:0,running:null,done:false,cal:'',created:Date.now()}))return false;
-  const find=()=>tasks.find(x=>x.id===id)||n;toast('Added: '+d.title,needsPhone(n)?'Put on phone':'Edit',()=>needsPhone(n)?openPhone([find()]):openTask(find()));return true}
+  const find=()=>tasks.find(x=>x.id===id)||n;const rings=phone&&d.start&&d.remind>=0?Math.max(at(n)-d.remind*6e4,Date.now()<at(n)-d.remind*6e4?0:at(n)):0;toast('Added: '+d.title+(rings>Date.now()?'. Rings at '+new Date(rings).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}):''),needsPhone(n)?'Put on phone':'Edit',()=>needsPhone(n)?openPhone([find()]):openTask(find()));return true}
 $('f-quick').addEventListener('submit',async e=>{e.preventDefault();const v=$('q').value;if(!v.trim())return $('q').focus();const o=parse(v);$('q').value='';hint();snap();sel=o.date;render();if(!await addTask({...o,remind:LS.get('dc-remind',10),note:''})){$('q').value=v;hint()}});
+function phoneState(){if(!phone)return;$('s-phone').hidden=false;$('s-page').hidden=true;const n=phone.state?.next;$('s-next').textContent=(phone.state&&!phone.state.ready?'Some phone settings are still off, so an alarm might not ring. ':'')+(n?`Next alarm: ${n.title}, ${new Date(n.at).toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'})}.`:'No alarms set. Tasks with a start time ring on this phone.')}
+if(phone){phone.onstate=()=>{phoneState();if(view==='todo')renderTodo()};document.querySelector('[data-a=savePhone]').hidden=true;phone.post({type:'hello'})}
+let sentTasks='';
+function toAndroid(){if(!phone||!ready.t)return;const L=tasks.filter(t=>!t.done&&(t.start||t.running)).map(t=>({id:t.id,title:t.title,date:t.date,start:t.start||'',mins:t.mins||0,remind:t.remind??-1,repeat:t.repeat||'',spent:Math.round(t.spent||0),running:t.running||0})),j=JSON.stringify(L);if(j!==sentTasks){sentTasks=j;phone.post({type:'tasks',tasks:L})}}
 let toPhone=false;
 function openTask(t,from){edit=t?.id||null;toPhone=false;$('t-more').open=!!t&&!!(t.repeat||t.note);$('dt-h').textContent=t?'Edit task':'Add task';$('t-del').style.visibility=t?'':'hidden';$('t-spl').hidden=!t;$('t-err').hidden=true;
   const v=t||{title:'',date:sel<today()?today():sel,start:'',mins:30,remind:LS.get('dc-remind',10),repeat:'',note:'',...from};
@@ -448,6 +458,8 @@ $('f-money').addEventListener('submit',async e=>{e.preventDefault();const amount
 $('msearch').addEventListener('input',renderMoney);
 all('.month').forEach(s=>s.addEventListener('change',()=>{month=s.value;render()}));
 $('s-cur').innerHTML=CUR.map(c=>`<option value="${c}">${c}, ${esc(new Intl.DisplayNames(undefined,{type:'currency'}).of(c))}</option>`).join('');
+const theme=()=>{const m=LS.get('dc-theme','')||'',e=document.documentElement;if(m)e.dataset.mode=m;else delete e.dataset.mode;document.querySelectorAll('meta[name=theme-color]').forEach((x,i)=>x.content=(m||['light','dark'][i])==='dark'?'#1a1a1a':'#f6f6f6');phone?.post({type:'theme',mode:m})};
+$('s-theme').value=LS.get('dc-theme','')||'';$('s-theme').addEventListener('change',()=>{LS.set('dc-theme',$('s-theme').value);theme();if(view==='report')chart()});
 $('s-cur').addEventListener('change',()=>{set={...set,currency:$('s-cur').value};saveSet();render()});
 
 /* phone calendar */
@@ -474,7 +486,7 @@ function chirp(){if(!ac||ac.state!=='running')return;const t=ac.currentTime;[0,.
 function ring(t,k,msg,key,quiet){ringing={t,key,k,msg};$('r-k').textContent=k;$('r-h').textContent=t.title;$('r-m').textContent=msg;$('r-go').hidden=!t.id||!!t.running;$('ring').showModal();clearInterval(beep);if(quiet)return;chirp();navigator.vibrate?.([300,150,300]);let n=0;beep=setInterval(()=>{if(++n>400)clearInterval(beep);else{chirp();navigator.vibrate?.(300)}},1500)}
 function stopRing(){clearInterval(beep);ringing=null}
 function check(){
-  if(ringing)return;const now=Date.now();
+  if(ringing||phone)return;const now=Date.now();
   const fire=(t,when,key,k,msg)=>{const w=snoozed[key]||when;if(now<w||now>w+6e5||(rung[key]&&!snoozed[key]))return false;const quiet=k==='Reminder'&&!snoozed[key]&&t.cal===calKey(t);rung[key]=now;delete snoozed[key];for(const x in rung)if(now-rung[x]>3*864e5)delete rung[x];LS.set('dc-rung',rung);ring(t,k,msg,key,quiet);return true};
   for(const t of tasks){if(t.done)continue;
     if(t.start&&t.remind>=0){const s=at(t);if(fire(t,s-t.remind*6e4,t.id+s+'r'+t.remind,'Reminder',`${s>now+3e4?'Starts at':'Due at'} ${hm(t.start)}${t.mins?', '+dur(t.mins)+' allocated':''}`))return}
@@ -484,7 +496,8 @@ setInterval(()=>{tick();check();if(today()!==seenDay){if(sel===seenDay)sel=today
 
 /* actions */
 const A={
-  settings(){$('s-cur').value=cur();show('d-set')},today(){sel=today();render()},day(b){sel=b.dataset.v;render()},
+  phoneSet(){phone?.post({type:'settings'})},
+  settings(){phoneState();$('s-cur').value=cur();show('d-set')},today(){sel=today();render()},day(b){sel=b.dataset.v;render()},
   details(){const v=$('q').value.trim();openTask(null,v?parse(v):null)},try(b){$('q').value=b.dataset.v;hint();$('q').focus()},tday(b){$('t-date').value=b.dataset.v;days()},savePhone(){toPhone=true;$('f-task').requestSubmit()},
   more15(b){const t=tasks.find(x=>x.id===b.dataset.id);if(t)upT(t,{mins:Math.min(1440,t.mins+15)})},
 editTask(b){const t=tasks.find(x=>x.id===b.dataset.id);if(t)openTask(t)},
@@ -537,10 +550,11 @@ async function connect(){
   const dead=()=>{clearTimeout(slow);status('The connection to your saved data was lost. Reload the page to continue.');render()};
   const ok=s=>{if(!s.metadata.fromCache){clearTimeout(slow);status('')}};
   const docs=s=>s.docs.map(x=>({id:x.id,...x.data()}));
-  db.collection(col('tasks')).onSnapshot(s=>{ok(s);tasks=docs(s);ready.t=ready.t||!s.metadata.fromCache||!s.empty;if(view!=='money')render()},dead);
+  db.collection(col('tasks')).onSnapshot(s=>{ok(s);tasks=docs(s);ready.t=ready.t||!s.metadata.fromCache||!s.empty;toAndroid();if(view!=='money')render()},dead);
   db.collection(col('money')).onSnapshot(s=>{ok(s);money=docs(s);ready.m=ready.m||!s.metadata.fromCache||!s.empty;render()},dead);
-  db.doc(col('meta')+'/settings').onSnapshot(s=>{if(s.exists)set={...s.data()};if(!s.metadata.fromCache)setOK=true;render()},dead);
+  db.doc(col('meta')+'/settings').onSnapshot(s=>{if(s.exists)set={...s.data()};if(!s.metadata.fromCache)setOK=true;if(phone&&setOK&&!set.androidApp){set={...set,androidApp:true};saveSet()}render()},dead);
 }
+theme();
 if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 }
 </script></body></html>
