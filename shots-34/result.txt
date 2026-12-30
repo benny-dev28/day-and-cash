@@ -1,0 +1,58 @@
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 30.751
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 13.3
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 7.505
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 8.368
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 11.597
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 4.565
+
+OK (1 test)
+
+
+
+io.github.bennydev28.dayandcash.AlarmTest:.
+
+Time: 1.232
+
+OK (1 test)
+
+
+process after closing: []
+closed app: rang

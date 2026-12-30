@@ -1,0 +1,291 @@
+12-30 07:48:19.747  1018  1291 D AdapterProperties: updateAllowlistedMediaPlayers 
+12-30 07:48:19.748  1018  1291 D AdapterProperties: updateAllowlistedMediaPlayers 
+12-30 07:48:19.776  1018  1018 V MediaPlayerList: Creating MediaPlayerList
+12-30 07:48:19.841  1018  1018 V MediaPlayerList: Creating MediaPlayerList
+12-30 07:48:19.893  1018  1018 V MediaPlayerList: Initializing MediaPlayerList
+12-30 07:48:19.983  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:19.983  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:20.006  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:20.007  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:20.139  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:20.139  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:22.050  1018  1018 V MediaPlayerList: Initializing MediaPlayerList
+12-30 07:48:22.228  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:22.228  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:24.525  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:24.525  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:24.740  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.741  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.741  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.741  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.742  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.742  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.742  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.825  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.827  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.827  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.827  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:24.827  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:26.457   523  1650 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10120; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-30 07:48:28.410  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:28.412  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-30 07:48:28.426  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-30 07:48:28.439  1018  1018 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-30 07:48:28.476  1018  1018 I MediaPlayerList: Adding wrapped media player: com.google.android.googlequicksearchbox at key: 1
+12-30 07:48:28.476  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-30 07:48:28.510  1018  1018 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-30 07:48:28.516  1018  1018 I MediaPlayerList: Adding wrapped media player: com.google.android.googlequicksearchbox at key: 1
+12-30 07:48:28.519  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:28.519  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:28.519  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:28.519  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:29.507  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-30 07:48:29.521  1018  1018 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-30 07:48:29.521  1018  1018 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-30 07:48:29.591  1018  1018 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-30 07:48:29.899  1018  1018 I MediaPlayerList: init: Browsable Player list size is 0
+12-30 07:48:29.900  1018  1018 I MediaPlayerList: Set active player to first default
+12-30 07:48:29.909  1018  1018 D MediaPlayerList: setActivePlayer(): setting player to com.google.android.googlequicksearchbox
+12-30 07:48:29.915  1018  1018 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-30 07:48:29.915  1018  1018 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=32257, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIc
+12-30 07:48:32.053  1018  1018 I MediaPlayerList: init: Browsable Player list size is 0
+12-30 07:48:32.053  1018  1018 I MediaPlayerList: Set active player to first default
+12-30 07:48:32.055  1018  1018 D MediaPlayerList: setActivePlayer(): setting player to com.google.android.googlequicksearchbox
+12-30 07:48:32.488  1018  1018 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-30 07:48:32.499  1018  1018 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=32257, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIc
+12-30 07:48:34.044  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.045  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.048  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.050  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.054  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.055  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.058  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.068  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.069  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.226  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.226  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:34.227  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-30 07:48:34.250  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-30 07:48:35.904   523  1655 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10144; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.sup
+12-30 07:48:36.191  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-30 07:48:36.194  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-30 07:48:36.628  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:36.628  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:36.853  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:36.853  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:37.255  3503  3645 I TestRunner: started: ringsOnLockedPhoneUntilStopped(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:48:39.192  3503  3645 I dayandcash: next alarm: 12s, 1 waiting, 0 due
+12-30 07:48:44.427  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.428  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.428  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:44.429  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:45.766  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:45.766  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:46.048  1032  1082 V SettingsSearchProvider: com.android.settings.datetime.timezone.TimeZoneSettings$1@f90b303 tried to add an empty non-indexable key
+12-30 07:48:46.921  1032  1082 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.LocationProviderStatusPreferenceController
+12-30 07:48:46.960  1032  1082 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.DateTimePreferenceController
+12-30 07:48:46.985  1032  1082 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController
+12-30 07:48:46.987  1032  1082 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController@58d4f08
+12-30 07:48:48.171   523  1649 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10129; uidState: CEM ; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService (h
+12-30 07:48:48.187   523  1100 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-30 07:48:50.311  1622  2359 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService
+12-30 07:48:51.155  3503  3503 I dayandcash: alarm fired: 1 due of 1
+12-30 07:48:51.170   523  2038 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ACTIVITY_STARTER; t
+12-30 07:48:51.186  3503  3503 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:48:51.247   473  2945 D MediaPlayerService: OMX service is not available
+12-30 07:48:51.421   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@26eb203 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity } b
+12-30 07:48:51.422   523  2695 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result code=0
+12-30 07:48:51.427   523   540 V WindowManager: Sent Transition #10 createdAt=12-30 07:48:51.410 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity 
+12-30 07:48:51.435   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@1dd4675 TransitionRequestInfo { type = KEYGUARD_OCCLUDE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.Alarm
+12-30 07:48:52.041   523   540 I ActivityTaskManager: Displayed io.github.bennydev28.dayandcash/.AlarmActivity for user 0: +576ms
+12-30 07:48:52.041   523   540 V WindowManager: Sent Transition #11 createdAt=12-30 07:48:51.429 via request=TransitionRequestInfo { type = KEYGUARD_OCCLUDE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.Al
+12-30 07:48:53.057   523  1779 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.googlequicksearchbox; callingUid: 10132; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.googlequicksearchbox/com.google.android.libraries.mdi.download.foreg
+12-30 07:48:53.315   473   513 D MediaPlayerService: OMX service is not available
+12-30 07:48:53.901   828  4830 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:48:53.901   828  4830 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:48:53.901   828  4831 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:48:57.633  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.633  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.634  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.635  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.637  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.637  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.638  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.639  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.639  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.639  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.639  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.639  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.641  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.642  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.642  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.644  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.644  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:57.646  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:48:58.194  4314  5019 W RankingPostProcessor: A card with invalid score: content://com.android.settings.slices/intent/screen_timeout
+12-30 07:48:58.846  1032  1063 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController
+12-30 07:48:58.919  1032  1063 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.LocationProviderStatusPreferenceController
+12-30 07:48:58.920  1032  1063 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.DateTimePreferenceController
+12-30 07:48:59.276  1032  1062 V SettingsSearchProvider: com.android.settings.datetime.timezone.TimeZoneSettings$1@f90b303 tried to add an empty non-indexable key
+12-30 07:48:59.500  1032  1062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController
+12-30 07:48:59.501  1032  1062 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController@c028571
+12-30 07:48:59.650  1032  1062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.LocationProviderStatusPreferenceController
+12-30 07:48:59.662  1032  1062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.DateTimePreferenceController
+12-30 07:49:00.469   523   817 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10144; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.sup
+12-30 07:49:03.850  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:03.850  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.696  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:04.697  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:05.840   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@c94f3ae TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity }
+12-30 07:49:06.098  3503  3503 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:49:06.098  3503  3503 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:49:06.169  3503  3645 I TestRunner: finished: ringsOnLockedPhoneUntilStopped(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:06.178   523  2045 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{99351b4 u0 io.github.bennydev28.dayandcash/.AlarmActivity t8 f}}
+12-30 07:49:06.248  3503  3503 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:49:06.352   523  1650 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{99351b4 u0 io.github.bennydev28.dayandcash/.AlarmActivity t8 f}}
+12-30 07:49:07.492   523   540 V WindowManager: Sent Transition #12 createdAt=12-30 07:49:05.837 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivit
+12-30 07:49:09.595  5418  5451 I TestRunner: started: recalculatingAtTheDueMomentKeepsTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:11.262  5418  5451 I dayandcash: next alarm: 4s, 1 waiting, 0 due
+12-30 07:49:15.408   523  2144 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10120; uidState: RCVR; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (h
+12-30 07:49:17.274  5418  5451 I dayandcash: next alarm: 0s, 1 waiting, 1 due
+12-30 07:49:18.816  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:18.816  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:18.830  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:18.830  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:22.277  5418  5418 I dayandcash: alarm fired: 1 due of 1
+12-30 07:49:22.294   523  1650 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ACTIVITY_STARTER; t
+12-30 07:49:22.305  5418  5418 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:22.405  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:22.405  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:22.441   473   513 D MediaPlayerService: OMX service is not available
+12-30 07:49:22.740  5418  5418 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:49:22.741  5418  5418 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:49:22.782  5418  5418 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:49:22.893  5418  5451 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:22.893  5418  5451 I TestRunner: finished: recalculatingAtTheDueMomentKeepsTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:23.606  5899  5919 I TestRunner: started: snoozeRingsAgain(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:25.219   523  2745 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ACTIVITY_STARTER; t
+12-30 07:49:25.276   473   513 D MediaPlayerService: OMX service is not available
+12-30 07:49:25.279  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:25.279  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:25.430  5899  5899 I dayandcash: next alarm: 299s, 1 waiting, 0 due
+12-30 07:49:25.460  5899  5899 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:49:25.461  5899  5899 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:49:25.502  5899  5899 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:49:25.701  5899  5919 I dayandcash: next alarm: 3s, 1 waiting, 0 due
+12-30 07:49:28.566  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:28.566  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:30.703  5899  5899 I dayandcash: alarm fired: 1 due of 1
+12-30 07:49:30.707   523  2143 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ACTIVITY_STARTER; t
+12-30 07:49:30.712  5899  5899 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:30.781   473  2944 D MediaPlayerService: OMX service is not available
+12-30 07:49:30.931  5899  5899 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:49:30.931  5899  5899 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:49:31.108  5899  5919 I TestRunner: finished: snoozeRingsAgain(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:31.806  6133  6153 I TestRunner: started: siteSendsTasksToTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:34.200  6133  6133 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:35.270  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:35.270  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:36.422  6133  6133 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:39.742  6133  6133 I dayandcash: next alarm: 6560s, 1 waiting, 0 due
+12-30 07:49:39.991  6327  6327 I dayandcash.test: Late-enabling -Xcheck:jni
+12-30 07:49:40.011  6327  6327 I dayandcash.test: Using CollectorTypeCC GC.
+12-30 07:49:40.172  6133  6153 I TestRunner: finished: siteSendsTasksToTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:41.192  6377  6397 I TestRunner: started: colourSetReachesTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:41.796  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:41.796  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:42.336  6377  6377 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:44.595  6377  6377 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:49:47.933   523  2695 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ACTIVITY_STARTER; t
+12-30 07:49:48.243   473  2944 D MediaPlayerService: OMX service is not available
+12-30 07:49:48.580   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@bf74650 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity } 
+12-30 07:49:48.598   523  1100 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (BAL_ALLOW_PERMISSION) result code=0
+12-30 07:49:48.956   523   540 V WindowManager: Sent Transition #23 createdAt=12-30 07:49:48.568 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity
+12-30 07:49:49.000  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:49.001  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:49:49.808   523   540 I ActivityTaskManager: Displayed io.github.bennydev28.dayandcash/.AlarmActivity for user 0: +1s263ms
+12-30 07:49:51.575   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@83de978 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=false baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity 
+12-30 07:49:51.840  6377  6377 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 07:49:51.840  6377  6377 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 07:49:51.878   523  1649 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{1c7a708 u0 io.github.bennydev28.dayandcash/.AlarmActivity t13 f}}
+12-30 07:49:51.918  6377  6377 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:49:51.918  6377  6377 W MediaPlayer: mediaplayer went away with unhandled events
+12-30 07:49:51.976  6377  6397 I TestRunner: finished: colourSetReachesTheAlarm(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:51.977   523   888 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{1c7a708 u0 io.github.bennydev28.dayandcash/.AlarmActivity t13 f}}
+12-30 07:49:52.252   523   540 V WindowManager: Sent Transition #24 createdAt=12-30 07:49:51.563 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=false baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivi
+12-30 07:49:53.731  6639  6661 I TestRunner: started: setupScreen(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:58.069  6639  6661 I TestRunner: finished: setupScreen(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:49:58.798  6719  6739 I TestRunner: started: leaveAlarmForClosedApp(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:50:00.027  6719  6739 I dayandcash: next alarm: 35s, 1 waiting, 0 due
+12-30 07:50:00.027  6719  6739 I TestRunner: finished: leaveAlarmForClosedApp(io.github.bennydev28.dayandcash.AlarmTest)
+12-30 07:50:19.837  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:19.837  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:22.193  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:22.193  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:32.216  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:32.216  1018  1018 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-30 07:50:35.164  6876  6876 I dayandcash: alarm fired: 1 due of 1
+12-30 07:50:35.168   523  2038 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.bennydev28.dayandcash; callingUid: 10192; uidState: RCVR; uidBFSL: n/a; intent: Intent { act=ring cmp=io.github.bennydev28.dayandcash/.AlarmService (has extras) }; code:ALARM_MANAGER_ALARM_CL
+12-30 07:50:35.184  6876  6876 I dayandcash: next alarm: nulls, 0 waiting, 0 due
+12-30 07:50:35.209   473   513 D MediaPlayerService: OMX service is not available
+12-30 07:50:35.402   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@1d2e93c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity } 
+12-30 07:50:35.403   523  2745 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result code=0
+12-30 07:50:35.813   523   540 I ActivityTaskManager: Displayed io.github.bennydev28.dayandcash/.AlarmActivity for user 0: +399ms
+12-30 07:50:35.813   523   540 V WindowManager: Sent Transition #30 createdAt=12-30 07:50:35.397 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { flg=0x10800000 cmp=io.github.bennydev28.dayandcash/.AlarmActivity
