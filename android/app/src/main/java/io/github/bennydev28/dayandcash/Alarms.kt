@@ -32,7 +32,7 @@ object Alarms {
         val rings = (due + planned + s.snoozes.map { if (it.at <= now) it.copy(at = now + 1000) else it }).sortedBy { it.at }
         s.queue = rings.take(100)
         val am = c.getSystemService(AlarmManager::class.java)
-        val fire = PendingIntent.getBroadcast(c, 1, Intent(c, AlarmReceiver::class.java), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+        val fire = PendingIntent.getBroadcast(c, 1, Intent(c, AlarmReceiver::class.java).addFlags(Intent.FLAG_RECEIVER_FOREGROUND), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val next = rings.firstOrNull()
         Log.i("dayandcash", "next alarm: ${next?.at?.minus(now)?.div(1000)}s, ${rings.size} waiting, ${due.size} due")
         if (next == null) { am.cancel(fire); return }
