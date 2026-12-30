@@ -2,6 +2,8 @@
     <style name="App" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:colorAccent">#2F6FDE</item>
         <item name="android:windowBackground">@color/band</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
     <color name="band">#F6F6F6</color>
     <color name="icon_back">#171717</color>

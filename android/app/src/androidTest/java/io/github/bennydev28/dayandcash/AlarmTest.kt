@@ -52,6 +52,16 @@ class AlarmTest {
         assertTrue("rings twice", Store(c).queue.isEmpty())
     }
 
+    @Test fun recalculatingAtTheDueMomentKeepsTheAlarm() {
+        val s = Store(c); val t = due(5); s.tasks = t; Alarms.reschedule(c)
+        c.getSystemService(AlarmManager::class.java).cancel(android.app.PendingIntent.getBroadcast(c, 1, Intent(c, AlarmReceiver::class.java), android.app.PendingIntent.FLAG_IMMUTABLE))
+        Thread.sleep(6_000); assertFalse(AlarmService.sounding())
+        Alarms.update(c, t)
+        assertTrue("alarm lost", until(10_000) { AlarmService.sounding() })
+        AlarmService.send(c, AlarmService.STOP); assertTrue(until(5_000) { !AlarmService.sounding() })
+        Alarms.update(c, JSONArray()); assertTrue(Store(c).queue.isEmpty())
+    }
+
     @Test fun snoozeRingsAgain() {
         AlarmService.ring(c, listOf(Ring("k", System.currentTimeMillis(), "Gym", "Starts at 5:00 PM")))
         assertTrue(until(8_000) { AlarmService.sounding() })

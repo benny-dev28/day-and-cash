@@ -50,6 +50,7 @@ object Ui {
 
     fun bars(a: Activity, light: Boolean) {
         WindowCompat.setDecorFitsSystemWindows(a.window, false)
+        if (android.os.Build.VERSION.SDK_INT >= 29) a.window.isNavigationBarContrastEnforced = false
         WindowCompat.getInsetsController(a.window, a.window.decorView).apply { isAppearanceLightStatusBars = light; isAppearanceLightNavigationBars = light }
     }
 }

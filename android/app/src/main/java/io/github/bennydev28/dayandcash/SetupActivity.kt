@@ -51,7 +51,7 @@ class SetupActivity : Activity() {
         }
         if (Build.VERSION.SDK_INT in 31..32) check("Exact time", "Lets the alarm ring at the right minute.", exactOn(this)) { open(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, pkg())) }
         if (Build.VERSION.SDK_INT >= 34) check("Full screen", "Shows the alarm over the lock screen.", fullScreenOn(this)) { open(Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, pkg())) }
-        check("Battery", "Stops the phone from putting alarms to sleep.", batteryOn(this)) { open(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, pkg())) }
+        check("Background running", "Stops the phone from putting alarms to sleep to save battery.", batteryOn(this)) { open(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, pkg())) }
 
         box.addView(Ui.text(this, "Sound", 22f, true), Ui.row(this, 28))
         box.addView(Ui.text(this, s.soundName, 17f), Ui.row(this, 4))
@@ -75,9 +75,9 @@ class SetupActivity : Activity() {
     }
 
     private fun check(name: String, why: String, ok: Boolean, fix: () -> Unit) {
-        box.addView(Ui.text(this, name + if (ok) ": on" else ": off", 19f, true), Ui.row(this, 20))
+        box.addView(Ui.text(this, if (ok) "$name: on" else "$name: needs turning on", 19f, true), Ui.row(this, 20))
         box.addView(Ui.text(this, why, 16f), Ui.row(this, 2))
-        if (!ok) box.addView(Ui.button(this, "Turn on ${name.lowercase()}", true, Ui.night(this)) { fix() }, Ui.row(this, 8))
+        if (!ok) box.addView(Ui.button(this, "Allow ${name.lowercase()}", true, Ui.night(this)) { fix() }, Ui.row(this, 8))
     }
 
     @Deprecated("Deprecated in Java")
