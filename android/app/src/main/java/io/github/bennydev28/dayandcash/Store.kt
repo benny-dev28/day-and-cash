@@ -33,6 +33,15 @@ class Store(private val c: Context) {
     var theme: String
         get() = p.getString("theme", "")!!
         set(v) = p.edit().putString("theme", v).apply()
+    /** Colours of the set chosen in the page: header, page, alarm screen and its text. */
+    fun colour(k: String, or: Int) = p.getInt("colour-$k", or)
+    val bandLight get() = p.getBoolean("bandLight", true)
+    fun colours(m: JSONObject) {
+        val e = p.edit()
+        for (k in listOf("band", "back", "alarm", "alarmInk")) runCatching { e.putInt("colour-$k", android.graphics.Color.parseColor(m.getString(k))) }
+        if (m.has("bandLight")) e.putBoolean("bandLight", m.getBoolean("bandLight"))
+        e.apply()
+    }
     var setupSeen: Boolean
         get() = p.getBoolean("setup", false)
         set(v) = p.edit().putBoolean("setup", v).apply()

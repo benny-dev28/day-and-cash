@@ -87,6 +87,19 @@ class AlarmTest {
         }
     }
 
+    @Test fun colourSetReachesTheAlarm() {
+        ActivityScenario.launch(MainActivity::class.java).use { s ->
+            var has = false
+            assertTrue("site did not load", until(60_000) { s.onActivity { a -> a.web.evaluateJavascript("!!window.DayCashAndroid&&!!document.getElementById('q')") { has = it == "true" } }; has })
+            Thread.sleep(2_000)
+            s.onActivity { it.web.evaluateJavascript("DayCashAndroid.postMessage(JSON.stringify({type:'theme',mode:'light',band:'#172a4f',bandLight:false,back:'#ffffff',alarm:'#1f5a4b',alarmInk:'#eafff7'}))", null) }
+            assertTrue("colour", until(8_000) { Store(c).colour("alarm", 0) == 0xFF1F5A4B.toInt() }); Thread.sleep(800); shot("colours")
+        }
+        AlarmService.ring(c, listOf(Ring("c", System.currentTimeMillis(), "Gym", "Starts at 5:00 PM"))); assertTrue(until(8_000) { AlarmService.sounding() })
+        c.startActivity(Intent(c, AlarmActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); assertNotNull(d.wait(Until.findObject(By.text("Stop")), 10_000)); Thread.sleep(800); shot("alarmcolour")
+        d.findObject(By.text("Stop")).click(); assertTrue(until(5_000) { !AlarmService.sounding() })
+    }
+
     @Test fun setupScreen() {
         c.startActivity(Intent(c, SetupActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         assertNotNull(d.wait(Until.findObject(By.text("Phone alarms")), 10_000)); Thread.sleep(800); shot("setup"); d.pressBack()

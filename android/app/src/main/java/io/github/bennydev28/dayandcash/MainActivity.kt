@@ -44,6 +44,7 @@ class MainActivity : Activity() {
             setBackgroundColor(Ui.back(this@MainActivity))
             webViewClient = client
             webChromeClient = chrome
+            setDownloadListener { u, _, _, _, _ -> if (u.startsWith("https:")) runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(u))) } }
         }
         offline = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; visibility = View.GONE; setBackgroundColor(Ui.back(this@MainActivity))
@@ -53,7 +54,7 @@ class MainActivity : Activity() {
             addView(Ui.button(context, "Try again", true, Ui.night(context)) { visibility = View.GONE; web.loadUrl(SITE) }, Ui.row(context, 20))
         }
         root = FrameLayout(this).apply { setBackgroundColor(Ui.band(this@MainActivity)); addView(web, -1, -1); addView(offline, -1, -1) }
-        Ui.insets(root); setContentView(root); Ui.bars(this, !Ui.night(this))
+        Ui.insets(root); setContentView(root); Ui.bars(this, Store(this).bandLight, !Ui.night(this))
         if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER))
             WebViewCompat.addWebMessageListener(web, "DayCashAndroid", setOf(ORIGIN)) { _, m, _, mainFrame, r -> if (mainFrame) { reply = r; runCatching { receive(JSONObject(m.data!!)) } } }
         if (b == null || web.restoreState(b) == null) web.loadUrl(SITE)
@@ -66,7 +67,7 @@ class MainActivity : Activity() {
         val s = Store(this)
         when (m.getString("type")) {
             "hello" -> {}
-            "theme" -> { s.theme = m.optString("mode"); root.setBackgroundColor(Ui.band(this)); web.setBackgroundColor(Ui.back(this)); Ui.bars(this, !Ui.night(this)) }
+            "theme" -> { s.theme = m.optString("mode"); s.colours(m); root.setBackgroundColor(Ui.band(this)); web.setBackgroundColor(Ui.page(this)); Ui.bars(this, s.bandLight, !Ui.night(this)) }
             "tasks" -> Alarms.update(this, m.getJSONArray("tasks"))
             "auth" -> s.auth = m
             "signout" -> { s.signOut(); Alarms.reschedule(this) }
@@ -79,7 +80,7 @@ class MainActivity : Activity() {
     /** Lets the page show the next alarm and whether anything still needs turning on. */
     private fun tell() {
         val n = Store(this).queue.firstOrNull()
-        reply?.let { r -> runCatching { r.postMessage(JSONObject().put("type", "state").put("ready", SetupActivity.ready(this)).put("next", n?.json() ?: JSONObject.NULL).toString()) } }
+        reply?.let { r -> runCatching { r.postMessage(JSONObject().put("type", "state").put("version", BuildConfig.VERSION_CODE).put("ready", SetupActivity.ready(this)).put("next", n?.json() ?: JSONObject.NULL).toString()) } }
     }
 
     override fun onResume() { super.onResume(); web.onResume(); tell() }
