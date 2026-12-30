@@ -47,3 +47,17 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: 'shots-${{ matrix.api }}', path: android/shots, retention-days: 7 }
+  results:
+    # keeps the latest unsigned app and test screenshots on their own branch, apart from the site
+    needs: [build, emulator]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out }
+      - run: |
+          rm -rf out/test-apks && cd out && echo "${{ github.sha }} emulator=${{ needs.emulator.result }}" > BUILD
+          git init -q -b build-output && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "Build output for ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" build-output
